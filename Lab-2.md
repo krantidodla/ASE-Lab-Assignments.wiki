@@ -1,7 +1,10 @@
 Source code contains different pages which cover all the requirements of lab assignment
 1. Login and Register pages
 2. Traffic API Map
-3. HTML5 new features page
+3. HTML5 new features page(main)
+
+In this website the flow navigates from login --> Traffic page --> Main page
+
 
 **1. Login And Register pages:**
 
