@@ -7,5 +7,11 @@ Web application Output:
 ![](https://github.com/krantidodla/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/search.png)
 
 Android app output:
+Below are the commands that have to be executed to deploy the app on Emulator:
+
+1. > cd 'go to the current directory of the application'
+2. > ionic cordova add android   - 'cordova' helps in converting web application to mobile app 
+3. > ionic cordova build android  - build the app and prepares it for running and deploying
+4. > ionic cordova run android  - runs the android app and deploys it to the Emulator which can be opened from Android studio
 
 ![](https://github.com/krantidodla/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/Emulator%20output.png)
