@@ -16,7 +16,7 @@ Application Screenshots
 ![](https://github.com/krantidodla/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/lab8_1.jpg)
 
 2. REST call for Knowledge API
-![](https://github.com/krantidodla/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/lab8_3.jpg)]]
+![](https://github.com/krantidodla/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/lab8_3.jpg)
 
 3. REST call for Movie API
 ![](https://github.com/krantidodla/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/lab8_4.jpg)
