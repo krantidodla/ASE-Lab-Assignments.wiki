@@ -27,20 +27,22 @@ Search for a movie and the details of the movie are displayed
 We can create a list of our favorite movies
 ![](https://github.com/krantidodla/ASE-Lab-Assignments/blob/master/Lab%2010_2/Documentation/lab10-3.jpg)
 Deployed it to local web, where it runs at localhost:5000
+
 Commands to local web
 * --->$ git init
 * --->$ git add .
 * --->$ heroku --version
 * --->$ heroku login
 	Enter your Heroku credentials:
-    Email: dnr38@mail.umkc.edu
+    Email: your email
 Password: *********
-Logged in as dnr38@mail.umkc.edu
+Logged in as your email id
 * --->$ heroku local web
 ![](https://github.com/krantidodla/ASE-Lab-Assignments/blob/master/Lab%2010_2/Documentation/lab10-4.jpg)
 ![](https://github.com/krantidodla/ASE-Lab-Assignments/blob/master/Lab%2010_2/Documentation/lab10-5.jpg)
 ![](https://github.com/krantidodla/ASE-Lab-Assignments/blob/master/Lab%2010_2/Documentation/lab10-6.jpg)
-commands to deploy to Heroku
+
+Commands to deploy to Heroku
 * --->$ heroku local web
 * --->$ git add .
 * --->$ git commit -am "lab 10"
@@ -54,9 +56,8 @@ commands to deploy to Heroku
 
 
 
-
-
-
 Lab 10 question 1 [Source Code](https://github.com/krantidodla/ASE-Lab-Assignments/tree/master/Lab%2010/Source)
+
 Lab 10 question 2 [Source code 2](https://github.com/krantidodla/ASE-Lab-Assignments/tree/master/Lab%2010_2/Source)
+
 link to deployed Heroku site [click me](https://quiet-bayou-21639.herokuapp.com/)
